@@ -1,0 +1,35 @@
+{
+  "contacts": [
+    {
+      "name": "John Doe",
+      "phone": "9876543210",
+      "email": "johndoe@gmail.com",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "Nareshkumar S",
+      "phone": "9944601396",
+      "email": "nareshkumarshankarjo@gmail.com"
+    },
+    {
+      "id": "3",
+      "name": "Priya Sharma",
+      "phone": "9123456789",
+      "email": "priya@gmail.com"
+    },
+    {
+      "id": "4",
+      "name": "Rahul Kumar",
+      "phone": "9988776655",
+      "email": "rahul@gmail.com"
+    },
+    {
+      "id": "5",
+      "name": "Anjali Devi",
+      "phone": "9090909090",
+      "email": "anjali@gmail.com"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

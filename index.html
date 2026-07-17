@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phonebook Application</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📞 Phonebook Application</h1>
+
+    <!-- Contact Form -->
+    <div class="form">
+
+        <!-- Hidden ID -->
+        <input type="hidden" id="contactid">
+
+        <div class="form-group">
+            <label>Contact Name</label>
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter Contact Name">
+        </div>
+
+        <div class="form-group">
+            <label>Phone Number</label>
+            <input
+                type="text"
+                id="phone"
+                maxlength="10"
+                placeholder="Enter Phone Number">
+        </div>
+
+        <div class="form-group">
+            <label>Email Address</label>
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter Email Address">
+        </div>
+
+        <div class="buttons">
+            <button id="saveBtn" onclick="SaveData()">
+                Save Contact
+            </button>
+
+            <button class="clear" onclick="ClearData()">
+                Clear
+            </button>
+        </div>
+
+    </div>
+
+    <hr>
+
+    <!-- Search -->
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="search"
+            placeholder="🔍 Search by Name or Phone..."
+            onkeyup="SearchData()">
+
+    </div>
+
+    <!-- Contact Table -->
+
+    <table>
+
+        <thead>
+
+            <tr>
+                <th>Name</th>
+                <th>Phone</th>
+                <th>Email</th>
+                <th width="180">Action</th>
+            </tr>
+
+        </thead>
+
+        <tbody id="result">
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<!-- JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
